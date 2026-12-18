@@ -191,20 +191,3 @@ iframe {
   align-items: center;
   top: 3px;
 }
-
-.vp-doc .t-table table {
-  display: table;
-  margin: 0;
-  overflow: visible;
-}
-.vp-doc .t-table tr,
-.vp-doc .t-table tr:nth-child(2n) {
-  background-color: transparent;
-  border-top: none;
-}
-.vp-doc .t-table th,
-.vp-doc .t-table td {
-  border: none;
-  background-color: transparent;
-  color: inherit;
-}

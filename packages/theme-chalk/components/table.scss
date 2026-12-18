@@ -1,30 +1,73 @@
 .t-table {
-  color: var(--t-text-color);
-  .t-table__thead-wrapper {
-    border-bottom: 1px solid var(--t-border-color);
-  }
-  .t-table__thead,
-  .t-table__tbody {
-    width: 100%;
-  }
-  .t-table__thead tr,
-  .t-table__tbody tr {
-    display: flex;
-    align-items: center;
-  }
-  .t-table__thead tr > th,
-  .t-table__tbody tr > td {
-    padding: 8px 0;
-    flex: 1;
-    text-align: left;
-  }
-  .t-table__tbody tr {
-    border-bottom: 1px solid var(--t-border-color);
-    &:hover {
-      background-color: var(--t-hover-color);
-    }
-  }
-  .cell {
-    padding: 0 10px;
-  }
+	color: var(--t-text-color);
+	&.t-table__bordered {
+		border: 1px solid var(--t-border-color);
+		border-radius: 8px;
+		.t-table__tbody tr:nth-last-child(1) {
+			border: none;
+		}
+
+		.t-table__thead tr > th,
+		.t-table__tbody tr > td {
+			box-sizing: border-box;
+			border-right: 1px solid var(--t-border-color);
+		}
+
+		.t-table__thead tr > th:nth-last-child(1),
+		.t-table__tbody tr > td:nth-last-child(1) {
+			border-right: none;
+		}
+
+		.t-table__thead tr > th:nth-last-child(1) {
+			border-top-right-radius: 8px;
+		}
+		.t-table__thead tr > th:first-of-type {
+			border-top-right-radius: 5px;
+		}
+	}
+
+	.t-table__thead-wrapper {
+		border-bottom: 1px solid var(--t-border-color);
+		background-color: var(--t-thead-color);
+		border-top-left-radius: 8px;
+		border-top-right-radius: 8px;
+	}
+	.t-table__thead,
+	.t-table__tbody {
+		display: table;
+		width: 100%;
+		margin: 0;
+		overflow: visible;
+		table-layout: fixed;
+		border-spacing: 0;
+		border-collapse: collapse;
+	}
+	.t-table__thead tr,
+	.t-table__tbody tr {
+		border-top: none;
+		background-color: transparent;
+	}
+	.t-table__thead tr > th,
+	.t-table__tbody tr > td {
+		padding: 8px 0;
+		border: none;
+		background-color: transparent;
+		color: inherit;
+		text-align: left;
+		vertical-align: middle;
+		box-sizing: border-box;
+	}
+	.t-table__tbody tr {
+		border-bottom: 1px solid var(--t-border-color);
+	}
+	.t-table__tbody tr.t-table__tbody--stripe {
+		background-color: #f8f8f8;
+	}
+	.t-table__tbody tr:hover {
+		background-color: var(--t-hover-color);
+	}
+	.cell {
+		padding: 0 10px;
+		word-break: break-word;
+	}
 }

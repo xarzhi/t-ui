@@ -7,7 +7,7 @@ const columnData = [
 	{
 		key: 'date',
 		title: 'Date',
-		width: '120',
+		width: 120,
 	},
 	{
 		key: 'name',

@@ -22,7 +22,6 @@
 
 <script setup>
 import { onMounted, reactive, toRefs } from "vue";
-import "highlight.js";
 
 const props = defineProps({
   compName: {

@@ -1,20 +1,15 @@
 import {
+  core_default
+} from "./chunk-2NE6D6F7.js";
+import {
   computed,
   defineComponent,
   h,
   ref,
   watch
 } from "./chunk-RJY4QFKG.js";
-import {
-  require_core
-} from "./chunk-DQWWQFJ7.js";
-import {
-  __toESM
-} from "./chunk-5WRI5ZAA.js";
-
-// node_modules/.pnpm/highlight.js@11.11.1/node_modules/highlight.js/es/core.js
-var import_core = __toESM(require_core());
-var core_default = import_core.default;
+import "./chunk-DQWWQFJ7.js";
+import "./chunk-5WRI5ZAA.js";
 
 // node_modules/.pnpm/@highlightjs+vue-plugin@2.1_e8caedf8bcfbce422acc36e3b02d1f9b/node_modules/@highlightjs/vue-plugin/dist/highlightjs-vue.esm.min.js
 var r = defineComponent({ props: { code: { type: String, required: true }, language: { type: String, default: "" }, autodetect: { type: Boolean, default: true }, ignoreIllegals: { type: Boolean, default: true } }, setup: function(e) {

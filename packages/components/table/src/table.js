@@ -15,4 +15,7 @@ export const TableProps = {
 		type: Boolean,
 		default: false,
 	},
+	height: {
+		type: Number,
+	},
 }

@@ -3,6 +3,8 @@ import Base from './base.vue'
 import zebra from './zebra.vue'
 import bordered from './bordered.vue'
 import customRender from './customRender.vue'
+import height from './height.vue'
+import Aligh from './align.vue'
 </script>
 
 # Table 表格
@@ -32,4 +34,16 @@ import customRender from './customRender.vue'
 
 <preview comp-name="table" demo-name="customRender">
   <customRender/>
+</preview>
+
+## 固定表头
+当数据较多时，用于展示
+<preview comp-name="table" demo-name="height">
+  <height/>
+</preview>
+
+## 对齐方式
+
+<preview comp-name="table" demo-name="align">
+  <Aligh/>
 </preview>

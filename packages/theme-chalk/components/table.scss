@@ -32,6 +32,23 @@
 		border-top-left-radius: 8px;
 		border-top-right-radius: 8px;
 	}
+	.t-table__tbody-wrapper {
+		&::-webkit-scrollbar {
+			width: 8px;
+		}
+
+		&::-webkit-scrollbar:horizontal {
+			height: 8px;
+		}
+		// &::-webkit-scrollbar-track {
+		// 	border-left: 1px solid var(--t-border-color);
+		// }
+
+		&::-webkit-scrollbar-thumb {
+			background-color: #ddd;
+			border-radius: 4px;
+		}
+	}
 	.t-table__thead,
 	.t-table__tbody {
 		display: table;

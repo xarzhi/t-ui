@@ -7,6 +7,13 @@
 			<template v-if="key === 'date'">
 				{{ new Date(date).toLocaleDateString() }}
 			</template>
+			<template v-if="key === 'opt'">
+				<div class="opt_box">
+					<t-button size="small">详情</t-button>
+					<t-button size="small" type="info">编辑</t-button>
+					<t-button size="small" type="danger">删除</t-button>
+				</div>
+			</template>
 		</template>
 	</t-table>
 </template>
@@ -25,6 +32,10 @@ const columnData = [
 	{
 		key: 'address',
 		title: 'Address',
+	},
+	{
+		key: 'opt',
+		title: '操作',
 	},
 ]
 
@@ -51,3 +62,11 @@ const tableData = [
 	},
 ]
 </script>
+
+<style>
+.opt_box {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+</style>

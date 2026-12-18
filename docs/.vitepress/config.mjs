@@ -22,6 +22,10 @@ export default defineConfig({
               text: "Message 消息提示",
               link: "/components/message/index",
             },
+            {
+              text: "Tree 消息提示",
+              link: "/components/tree/index",
+            },
           ],
         },
       ],

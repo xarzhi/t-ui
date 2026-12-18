@@ -16,7 +16,7 @@ import {
 var import_core = __toESM(require_core());
 var core_default = import_core.default;
 
-// node_modules/.pnpm/@highlightjs+vue-plugin@2.1_4e0927a913fc1183f9d6a15cf7de1a8a/node_modules/@highlightjs/vue-plugin/dist/highlightjs-vue.esm.min.js
+// node_modules/.pnpm/@highlightjs+vue-plugin@2.1_e8caedf8bcfbce422acc36e3b02d1f9b/node_modules/@highlightjs/vue-plugin/dist/highlightjs-vue.esm.min.js
 var r = defineComponent({ props: { code: { type: String, required: true }, language: { type: String, default: "" }, autodetect: { type: Boolean, default: true }, ignoreIllegals: { type: Boolean, default: true } }, setup: function(e) {
   var n = ref(e.language);
   watch(function() {
@@ -32,16 +32,16 @@ var r = defineComponent({ props: { code: { type: String, required: true }, langu
   return { className: computed(function() {
     return o2.value ? "" : "hljs " + n.value;
   }), highlightedCode: computed(function() {
-    var l;
+    var a;
     if (o2.value) return console.warn('The language "' + n.value + '" you specified could not be found.'), e.code.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;");
     if (r2.value) {
-      var a = core_default.highlightAuto(e.code);
-      return n.value = null !== (l = a.language) && void 0 !== l ? l : "", a.value;
+      var l = core_default.highlightAuto(e.code);
+      return n.value = null !== (a = l.language) && void 0 !== a ? a : "", l.value;
     }
-    return (a = core_default.highlight(e.code, { language: n.value, ignoreIllegals: e.ignoreIllegals })).value;
+    return (l = core_default.highlight(e.code, { language: n.value, ignoreIllegals: e.ignoreIllegals })).value;
   }) };
 }, render: function() {
-  return h("pre", {}, [h("code", { class: this.className, innerHTML: this.highlightedCode })]);
+  return h("pre", {}, [h("code", { class: this.className, innerHTML: this.highlightedCode, tabindex: "0" })]);
 } });
 var o = { install: function(e) {
   e.component("highlightjs", r);

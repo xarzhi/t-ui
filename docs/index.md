@@ -3,13 +3,13 @@
 layout: home
 
 hero:
-  name: "t-ui"
-  text: "A VitePress Site"
-  tagline: My great project tagline
+  name: "T-UI"
+  text: "一个简单的vue3组件库"
+  tagline: 一个使用vue3打造的antd风格组件库
   actions:
     - theme: brand
-      text: Markdown Examples
-      link: /markdown-examples
+      text: 查看组件
+      link: /components/button/index
     - theme: alt
       text: API Examples
       link: /api-examples
